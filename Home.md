@@ -2,21 +2,27 @@
 Once the installation is complete, you can use Redpaper in two ways, with command mode and with  
 and with interactive shell.
 
-## Command Mode
+## Command Line Mode (CLI)
 You can run the redpaper command with arguments to perform tasks The list of arguments can be
 listed by  
 running `redpaper -h` or `redpaper --help` The arguments are:  
-
-    -h, --help            show this help message and exit  
-    -d, --download        Downloads new wallpapers sets one of them  
-    -c, --change          sets a wallpaper without getting new ones  
-    -a, --all             Download new wallpapers and set one of them  
-    -l LIMIT, --limit LIMIT
-                            Number of wallpapers to look for. Default = 5  
-    -R, --any             Sets a random wallpaper form all the downloads  
-    -r, --recent          Sets a random wallpaper from recent downloads  
-
-## Interactive mode
+```  -h, --help            show this help message and exit
+  -d, --download        Downloads new wallpapers
+  -c, --change          sets a wallpaper without downloading new ones
+  -a, --all             Download new wallpapers and set one of them
+  -l NUMBER, --limit NUMBER
+                        Number of wallpapers to look for. Default = 1
+  -R, --any             Sets a random wallpaper form all the downloads
+  -r, --recent          Sets a random wallpaper from recent downloads
+  -p PATH, --path PATH  Sets the path where wallpapers are downloaded. The
+                        path has to be in quotes
+  -i IMAGE_PATH, --image IMAGE_PATH
+                        Sets a user specified image as wallpaper. Path has to
+                        be in quotes
+  -s, --settings        change settings permanently
+  -b, --back            Sets the previous image as wallpaper
+```
+## Interactive mode (TUI)
 You can also run redpaper in interactive mode, that does not involve typing commands.  
 To actaivate this mode, simply run redpaper without any arguments to bring it up.  
 The main menu will come up as shown below:  
